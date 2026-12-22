@@ -1,0 +1,15 @@
+row_id,sku,name,quantity
+insert,INSERT-001,Synthetic insert product,3
+update-before,UPDATE-001,Original product,2
+update-after,UPDATE-001,Updated product,7
+query-present,QUERY-001,Synthetic query product,5
+query-missing,QUERY-MISSING,,
+invalid-name-empty,INVALID-NAME-EMPTY,,1
+invalid-name-whitespace,INVALID-NAME-SPACE," 	
+",1
+invalid-sku-empty,,Synthetic invalid SKU product,1
+invalid-sku-whitespace," 	
+",Synthetic invalid SKU product,1
+invalid-negative,INVALID-NEGATIVE,Synthetic invalid quantity product,-1
+duplicate-original,DUPLICATE-001,Original duplicate product,4
+duplicate-repeat,DUPLICATE-001,Second duplicate product,6

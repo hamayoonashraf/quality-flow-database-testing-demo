@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="330" viewBox="0 0 940 330" role="img" aria-labelledby="title description">
+  <title id="title">Synthetic product and transfer-ledger database workflows</title>
+  <desc id="description">Two independent local workflows use Python SQLite modules and synthetic CSV inputs: products, and double-entry transfers with isolated databases.</desc>
+  <rect width="940" height="330" fill="#ffffff"/>
+  <g font-family="Arial, sans-serif" font-size="16" fill="#172033" text-anchor="middle">
+    <text x="470" y="30" font-size="20" font-weight="bold">Local synthetic SQLite QA demo</text>
+    <rect x="30" y="60" width="200" height="78" rx="8" fill="#e8f1ff" stroke="#3268a8"/>
+    <text x="130" y="88">Products</text>
+    <text x="130" y="112" font-size="13">tests + products.csv</text>
+    <rect x="360" y="60" width="220" height="78" rx="8" fill="#e7f6ec" stroke="#398258"/>
+    <text x="470" y="88">database.py</text>
+    <text x="470" y="112" font-size="13">insert / update / query</text>
+    <rect x="710" y="60" width="200" height="78" rx="8" fill="#fff3db" stroke="#a47424"/>
+    <text x="810" y="88">SQLite products</text>
+    <text x="810" y="112" font-size="13">product constraints</text>
+    <path d="M230 99h130 M580 99h130" stroke="#475569" stroke-width="2"/>
+    <path d="M350 94l10 5-10 5 M700 94l10 5-10 5" fill="none" stroke="#475569" stroke-width="2"/>
+    <rect x="30" y="170" width="200" height="78" rx="8" fill="#e8f1ff" stroke="#3268a8"/>
+    <text x="130" y="198">Transfers</text>
+    <text x="130" y="222" font-size="13">tests + transfers.csv</text>
+    <rect x="360" y="170" width="220" height="78" rx="8" fill="#e7f6ec" stroke="#398258"/>
+    <text x="470" y="198">ledger.py</text>
+    <text x="470" y="222" font-size="13">atomic double-entry transfers</text>
+    <rect x="710" y="170" width="200" height="78" rx="8" fill="#fff3db" stroke="#a47424"/>
+    <text x="810" y="194">SQLite ledger</text>
+    <text x="810" y="216" font-size="13">accounts / transfers / entries</text>
+    <path d="M230 209h130 M580 209h130" stroke="#475569" stroke-width="2"/>
+    <path d="M350 204l10 5-10 5 M700 204l10 5-10 5" fill="none" stroke="#475569" stroke-width="2"/>
+    <rect x="235" y="270" width="470" height="45" rx="8" fill="#f3f4f6" stroke="#64748b" stroke-dasharray="6 4"/>
+    <text x="470" y="290" font-size="14">Ledger tests: in-memory SQLite; concurrency uses temporary files</text>
+    <text x="470" y="307" font-size="12">Execution requires separate approval</text>
+  </g>
+</svg>

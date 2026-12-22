@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+venv/
+dist/
+test-results/
+test-evidence/
+failure-evidence/
+qualityflowAgent-log/
+*.db
+*.sqlite
+*.sqlite3
